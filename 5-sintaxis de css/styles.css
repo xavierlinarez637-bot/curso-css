@@ -1,0 +1,14 @@
+/* 
++selector:el elmento al que vamos a aplicar estilos
+*propiedad:lo que  vamos a cambiar
+*valor:el nuevo valor que le vamos a dar a la propiedad
+*propiadd-valor:se le dedomina declaracion
+*al conjunto de selector+declaraciones (es) se le dodomina regla
+*/
+
+/* select{
+propiedad:valor;
+propiedad2:valor;
+propiedadn:valor;
+
+} */

@@ -1,0 +1,30 @@
+/*  
+  la prppiedad display nos sirve para cambiar el contexto de os elemtos dentro del navegador  
+ admite varios valores 
+       nome: hace que el elemento no se muestre, pero sigue cargandose.
+       block: hace que el elemento sea de bloque 
+       inline: hace que el elemento se de linea 
+       inline-block: hace que el elemnto se de linea pero admite medidas y margenes verticales  */
+       
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #333;
+}
+
+
+.text{
+    background-color: blue;
+}
+
+.link{
+    background-color: aqua;
+    /* display: block; */
+    display: inline-block;
+    width: 150px;
+    margin-top: 50px;
+}

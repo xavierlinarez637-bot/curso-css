@@ -1,0 +1,44 @@
+/* 
+    decimos que un contenido desborda cuando la caja es mas pequeña que el contenedor 
+    Overflow: 
+        es la pripiedad que controla que debe hacer la caja cunado su contenido  se desborda del contenedor.
+        es un shorthand que engloba overflow-x y overflow-y
+        tiene 4 posibles valores:
+        visible:es el valor por defecto.
+        hidden:es contenido que se desborda no se vera. si si aplicamos esta propiedad en un solo eje, el otro se pondra automaticamente en el valor scroll.
+        scroll: aparecera barras de scroll en el caso qur hiciera falta.
+        
+        */
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #333;
+}
+
+.box{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    background-color: brown;
+    width: 300px;
+    height: 300px;
+    color:#000;
+    /* overflow:auto ; */
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.box-1, .box-2{
+    padding: 10px;
+    background-color: lightcoral;
+}
+
+.text{
+    /* width: 350px; */
+    margin: 0;
+
+}

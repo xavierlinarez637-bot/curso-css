@@ -1,0 +1,37 @@
+ /* como funciona css
+
+especifidad:establece como de especifio es un selector pra sabver que estilos aplicar.
+el calculo se realiza de la siguente forma:
+     etiquetas y pseudoelemntos 001 clases,atributos y pseudoclases 010
+     ids 100
+     estilos en linea 1000
+
+     cascada: funciona siempre que la especifidad sobre el elemento sea el mismo 
+     
+     herencia:es la capacidad que tienen algunos elementos de heredar algunos algunas propiedades 
+     de sus elementos contenedores (padres,abuelos.ect)
+      */
+    
+body{
+    background-color: #333;
+}
+
+.title{
+   color:chartreuse;
+   font-size: 10px;
+}
+
+.text{
+    color:aqua;
+}
+ .link{
+    color:inherit;
+ }
+
+ .list{
+    color:navy
+ }
+
+ .list-item-extra{
+    color:initial;
+ }

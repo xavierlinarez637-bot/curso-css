@@ -1,0 +1,161 @@
+/* 
+   la propiedad position nos permite posicionar los elemntos . hay algunos conceptos que tienen que conocer para entender pisiton
+   
+   flujo de redenrizado : por norma general los elemntos se dibujan de izquierda a derecha 
+   y de arriba hacia abajo. el puton 0,0 de los  elemntos, por norma general, es la esquina superior izquierda
+
+   espacio reservado : es un espacio de um elemneto asignado en el navegador 
+
+   elemento posicionado: esto significa qie el elemnto tiene la propiedad position
+   con un valor distinto de "static" que es el valor qur tiene sta propiedad por defecto
+   
+   stackin context: contexto de apilamiento es el order que se le apilaran 
+   las cajas que se superponen, desntro del mismo contenedor 
+   
+   al posicionar un elemento se habilitan 5 propiedades que podemos utillizar para mover los elementos en los 3 ejes 
+
+   top: el elemento se movera desde la parte superior la distancia que hayamos indicado 
+
+   rigth: el elemnto se movera desde la parte drecha a la distancia que le hayamos indicado 
+
+   bottom: el elemnto se movera desde la parte inferior a la distancia que le hayamos indicado 
+
+   left: el elemnto se movera desde la izquierda a la distancia que le hayamos indicado 
+
+   z-index: nos permite mover el elemento en el contexto de apilamiento (eje Z)
+
+   nota: si a un elemento le aclaramos la propiedad top y/o left, las propiedades bottom y/o rigth 
+   no funcionaran 
+
+
+   los posibles valores que le podemos dar son : 
+
+   static: es el valor qur tiene por defecto un elemento con este valor el ELEMNYO NO ESTA POSICIONADO
+   y por lo cula no podemos moverlo 
+
+   relative: el elemento mantendra su posicion y medidas en el flijo renderizado
+   y mantendra su espacio reservado. si lo movemos usara su posicion en el html como punto de referencia 
+   
+   absolute: el elemento perdera sus mediad y espacio reservado. si lo movemos usara el elemnto padre posicionado como referencia . si no tiene ninguno usara el elemento html de referencia 
+
+   fixed: el perdera sus mediadas y su espacio reservado si lo movemos usara el elemento html de referencia y ademas se quedara fijo en esa posicion aunque hagamos scoll
+
+   sticky: es una mezcla de posicion relativa y fixed.
+   con este tipo de posicionamiento los valores top,left,bottom,rigth no siren para mover elemento si no para undicarle en que punto pasara a tener un comportamien de posicionamiento de fixed, hasta llegar a ese punto se comportara como si estuviera relative. 
+
+   z-index: es la propiedad que nos permite ordenar los elementos superpuestos para controlar cula se coloca delante y cula pior detras.
+   */
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: #333;
+    padding-top:70px
+}
+/* 
+.box{
+     width: 100px;
+    height: 100px; 
+    text-align: center;
+} */
+/*  
+.container{
+  
+    width: 300px;
+    height: 300px;
+    position: relative;
+  
+
+/* }
+
+.box-1{
+    background-color: aqua;
+    /* position: relative;
+    border-radius: 50px;
+    top: 100px;
+    left: 100px;
+    position: absolute;
+    right: 0; 
+    bottom: 0;
+    width: 100px;
+    height: 100px;
+} 
+
+/*  
+
+.box-2{
+    background-color: blue;
+    position: absolute;
+     right:0;
+    bottom: 0;
+     width: 100px;
+    height: 100px;
+} */
+/* 
+.link{
+    position: absolute;
+    background-color: brown;
+    width:200px;
+    top: 50px;
+}  */
+ 
+
+.header{
+text-align: center;
+background-color: cornflowerblue;
+padding: 25px 0;
+color :blueviolet;
+position: sticky;
+top: 0;
+width:100%
+}
+
+.link{
+    background-color: brown;
+    position: fixed;
+     width: 200px; 
+     border-radius: 50px;
+     text-align: center;
+     color:aqua;
+    box-shadow: 1px 1px 5px 1px purple;  
+    border-style: double;
+}
+
+.img{
+    width: 20px;
+    height: 20px;
+ display: block;
+ top: 100%;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    color:black
+}
+
+.box-1{
+    background-color: aqua;
+}
+
+.box-2{
+    background-color: blueviolet;
+}
+
+.box-3{
+    background-color: crimson;
+}
+
+.title{
+    background-color: blueviolet;
+    text-align: center;
+    border-radius: 50px;
+    box-shadow: 5px 10px 5px 1px blue;
+    border-style: dotted;
+}
+
+

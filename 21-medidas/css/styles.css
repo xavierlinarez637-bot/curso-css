@@ -1,0 +1,78 @@
+/* 
+  las medidas de css se pueden agrupar en dos grupos, absoluto y relativos 
+
+  las medidas absolutas NO CAMBIAN y siempre mantendran su tamaño independientemente del dispotsitivo o la interaccion del usuario.
+la mas usads es px (pixeles) cuya mediad es 1/96 en lin, pero existen otras como : cm (centimetros), mm (milimetros) , in (pulgadas), pt (puntos) y pc (picas),q (cuarto de milimetro
+
+las mdidas relativas siempre depende de un contxto son las que se recomienda usar en su gran mayoria de  acciones porque nos va a permitir que todos los elemntos escalen proporcionalmente.
+las mas usadas son em,%,vw,vh,vmin,y vmax aunque tenemos otras como:
+ex:altura x de la fuente del elemneto 
+ch: la medida del ancho del glijo "0" de la letra del elmnto 
+lh: altura de la liena del elemento
+
+*/
+
+body{
+  position: relative;
+  min-height: 100vh;
+  background-color: #333;
+  color:salmon;
+  margin: 0;
+  border: 4px solid red;
+ 
+}
+
+
+.header{
+ color:salmon;
+  /* text-align: center;
+  height: 100vh;
+   */
+
+}
+/* 
+.title{
+  font-size: 3rem;
+}
+
+.link{
+  background-color: blueviolet;
+  color: white;
+  padding: 1em  2em;
+  border-radius: 0.5em;
+  font-size: 2rem;
+} */
+
+.box{
+  width: 100%;
+  max-width: 800px;
+  min-width: 600px;
+  height: 60vw;
+  max-height: 300px;
+  min-height: 100px;
+    background-color: brown;
+}
+
+.box-children{
+  position: sticky;
+  /* width:50%;
+  height: 150px;
+  width: 30vmax;
+  height: 150px; */
+  background-color: salmon;
+}
+
+.footer{
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 1rem 0;
+  color: silver;
+  text-align: center;
+  background-color: aqua;
+
+}
+
+.p{
+  margin: 0;
+}

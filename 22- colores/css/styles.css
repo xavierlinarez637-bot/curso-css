@@ -1,0 +1,101 @@
+/* 
+  colores
+   la mayoria de las panyallas funcionan con un modo de color adictivo. la suma de RGB da como resultado un blanco tenemos varias formas de dar color en css
+   
+   keywords: palabras claves que representan colores https://www.w3.org/wiki/css/properties/color/kewords
+   importante: redordar que existe el color trasparent
+
+   currentcolor: es una palabra clave qu se puede usar en lugar de cualquier valor  de color y usara el valor ya sea establecido o heredado por la propiedad color 
+   
+   RGB/RGBA: en el modo RGB tenemos tres canales (red,gree, blue) y tenemos 8 bitts de color por canal (cada bitt tien dos posibles valores 0 o 1) lo que signifca que tenemos 256 posibles valores por canal (0-255) y el valor RGB se representa como rgb(255,0,0) para rojo, rgb(0,255,0) para verde y rgb(0,0,255) para azul. RGBA es similar pero incluye un canal alfa para la opacidad (rgba(255,0,0,1) para rojo completamente opaco y rgba(255,0,0,0)
+
+   esto nos da un valor de 255 * 255 * 255 = 16777216 colores posibles
+
+   su sintaxis es rgb(red, green, blue) o rgba(red, green, blue, alpha) donde cada valor puede ser un numero entre 0 y 255 o un porcentaje entre 0% y 100%
+
+   si tenemos todos los canales a 0 tendremos un negro puro y si le ponemos 255 tendremos un blanco
+   
+   para movernos por la gama de grises debemos poner los tres canales con el mismo valor, si ponemos los tres canales a 128 saldra un gris puro 
+
+   el modo RGB nos da la opcion de utilizar un cuarto canal que corresponderia al canal alpha es decir la trasparencia y su valor va de 0 a 1. tenemos dos sintaxis para utilizar el canal alpha 
+   rgba(R,G,B,A)
+   rgb(R G B / A)
+
+  hexadecimal
+    la notacion hexadecimal es la mas comun en desarrollo wed, se basa en los mismos principios que el rgb pero escrito en notacion hexacedimal.
+    
+    el sistema hexadecimla es un sistema basado en 16 valores del 1 al 15
+    utiliza los digitos del 0 al 9 y las letras de la a a la f 
+
+    esre tipo de notacion tambien necesitamos 256 valores 
+    
+    se componen de 16 caracteres en parejas ya que 16*16 = 256
+    0 1 2 3 4 5 6 7 8 9 a b c d e f
+    0 1 2 3 4 5 6 7 8 9 a b c d e f 
+
+    para indica que vamos a usar notacion hexadecimal debemos usar el simbolo hash/almohadilla # y a cotinuacion uaremos esta notacion por parejas.
+    #RRGGBB
+    cuando una parej usa el mismo valor se puede omitir el segundo valor siempre que se haga en las tres parejas 
+    
+    rgb(255,255,255) : #ffffff o #fff
+    rgb(0,0,0) : #000000 o #000
+    
+    tambien tenemos la opcion de usar transparencias en hexadecimal añadien un cuarto canal que sigue las mismas normas.
+    rgb(0 0 0 / 0.5) : #00000080 o #0007
+
+    HSL/HSLA
+
+    es el modo  de color mas intuitivo para los humanos, su nombre viene de las siglas hue (tono) saturation (saturacion) y lightness (luminosidad) y alpha (opacidad)
+
+    el primer valor es el angulo en el circulo cromatico donde 0 y 360 sera el color rojo y hay ciertos valores que pueden servir como referencia para relcionar mejor los colores con sus angulos
+
+    0=rojo
+    60=amarillo
+    120=verde
+    180=cian
+    240=azul
+    300=magenta
+
+    elsugunodo valor es la saturacion o intencidad del color 
+    0%=gris
+    100%=color puro
+
+    el tercer valores la luminocidad del color
+    0%=negro, nada de luz
+    100%=blanco, maxima luz
+
+    nota : es importante que aunque el valor de  saturacion o luminancia sea 0 hay que poner 0% si no , no funcionara 
+
+    el modo hsl tambien admite tranparencia y su sintaxis es la misma que la del modo rgb. tenemos dos sintaxis disponibles 
+    hsla(h,s,l,a)
+    hsl(h s l / a)
+     en ambos casos el valor alpha va de 0 a 1
+
+    existen cuatro tipos de color en lo que estan trabajando que serian cmyk(cyan, magenta, yellow, black)
+    hwb (hue whiteness, blackness), lch(ligtness, chroma, hue) todos estan el borrador del modulo de color de nivel 4 pero aun no es estandar
+
+    */
+
+body{
+    background-color:mediumorchid;
+   background-color: hsl(0, 100%, 70%);
+}
+
+
+
+.box{
+    /* border-top: 600px solid red;
+    border-left: 400px solid transparent;
+    border-right: 400px solid transparent; */
+   width: 300px;
+    height: 300px; 
+    background-color: #3338;
+    /* background-color: rgb(68, 18, 18);
+    background-color: rgb(0 0 0 / 0.1);
+     */
+     box-shadow: 10px 10px 15px rgb(0 0 0 / 0.5);
+     border-radius: 10px;
+     text-align: center;
+     color: rgb(0 0 0);
+     
+}

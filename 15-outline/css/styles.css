@@ -1,0 +1,49 @@
+/* 
+    outline es la propiedad que nos permite dibujar un molde por fuera del molde de caja. 
+    es un shorthand esglobado 
+          outline-width: contola el ancho del outline
+          outline-style: controla es estilo del outline 
+          outline-color: controla el color de outline
+          
+          
+    tines las misma propiedades y sintaxis que border,
+    pero con algunas diferencias
+           no ocupa sitio ya que no forma parte del box-model
+           no se puede rodear
+           no se puede controloar los lados de forma independiente
+           
+           
+    tambien cuenta como la propiedad ouytline-offset, que nos permite aumentar o disminuir a distancia del outline en relacion a la caja a la que pertenece 
+    
+    */
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #333;
+
+}
+
+
+.border,
+.outline{
+    background-color: #666;
+    width: 100px;
+    padding: 10px 25px;
+    margin: 50px 10px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.border{
+    border: 2px solid red;
+}
+
+.outline{
+    outline: 3px solid red;
+    outline-offset: -13px;
+    border: 3px solid lightcoral;
+}

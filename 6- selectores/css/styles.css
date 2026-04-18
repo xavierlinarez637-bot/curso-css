@@ -1,0 +1,96 @@
+/*  
+ selectores simoles 
+sellectores elemtales
+  selector universal :*
+  selector de tipo o etiqueta.:nombre de la etiqueta
+slectors de atributos
+  id:id del elemento
+  clase:clase del elemento
+  otros atributos
+
+  [atributo]
+  [atributo=valor]
+  [atributo ^=valor ]
+  [atributo*=valor]
+  [atributo$=valor]
+  [atribut|=valor]
+
+selectores compuestos 
+selectores agrupados 
+selcetores combinadores
+
+
+
+
+*/
+/* 
+*{
+    background-color: darkslateblue;
+}   
+
+h1{
+    background-color: aqua;
+}
+
+p{
+    background-color: blue;
+} */
+
+
+/* 
+.title{
+background-color: blueviolet;
+}
+
+.text{
+    background-color: aqua;
+}
+
+[href]{
+    background-color: deeppink;
+}
+
+[href="https://www.youtube.com"]{
+    background-color: coral;
+}
+
+[href^=color]{
+    background-color: lightsalmon;
+}
+
+
+[href*=modo]{
+    background-color: hotpink;
+}
+
+
+[href$=rojo]{
+    background-color: rgb(0, 51, 145);
+}
+
+[lang|="en"]{
+    background-color: magenta;
+} */
+/* 
+.text,
+.text-2,
+.text-3,
+.text-4{
+    background-color: steelblue;
+}
+ /* 
+div .title-2{
+    background-color: purple;
+}
+
+.text-2 + .title-2{
+    background-color: aqua;
+}
+.text-2 ~ p{
+    background-color: teal;
+} */
+
+.container p{
+    background-color: tomato;
+}
+

@@ -1,0 +1,139 @@
+/* 
+margin:
+    
+     s la propiedad que nos permite generar espacios entre los elemnto.
+     es una shorthand (propiedad abreviada ) que controla 
+     los 4 dalos posibles de los que dar margenes.
+     margin-top:margen superior 
+     margin-rigth:margen derecho
+     margin-bottom :margen inferior 
+     margin-left:margen izquierdo
+     
+     
+     admite hasta 4 valores que van en el orden de las agujas de reloj-
+     4 valores : margin:top  righth bottom left;
+     3 valores :margin:top left/rigth bottom ;
+     2 vaores :margin:top/bottom left/rigth; 
+
+     controla los cuarto lados posibles a los que dar padding.
+
+     admite hasta 4 valores que van en el orden de las agujas de reloj.
+
+     4 valores:padding:top rigth bottom left;
+     3 valores:padding:top left/rigth bottom;
+     2 valores :padding:top/bottom left/rigth
+     1 valor:padding:top/rigth/bottom left
+
+
+border:
+    es la propiedad que nos permite modificar el borde de la caja
+    es un shotrhand (propiedad abreviada) que agrupa 3 propiedades
+          border-wdth:ancho dek borde
+                 border-top-width
+                 border-rigth-width
+                 border-bottom-width
+                 border-left-width
+          barder-style:estilo del borde 
+                   border-top-style
+                 border-rigth-style
+                 border-bottom-style
+                 border-left-style
+                 listado de valores de style:
+                 nome
+                 hidden
+                 dotted
+                 dashed
+                 solid
+                 double
+                 ridge
+                 inset
+                 autset
+
+          barder-color:color del borde
+                   border-top-color
+                 border-rigth-color
+                 border-bottom-color
+                 border-left-color
+
+
+   box-sizing:
+       es la propiedad que nos permite controlar el caculo que hace el navegador 
+       a la hora de modificar las propiedades content,padding y border.
+       los 2 valores que les podemos dar son: 
+             content-box:valor por defecto
+             border-box:calculo del tamaño del elemento
+             incluyendo el padding y el border. 
+      */
+
+
+*{
+      box-sizing: border-box;
+}
+
+
+body{
+      background-color: #333;
+      color:#fff;
+      margin: 0;
+}
+
+header{
+      background-color: red;
+      height: 50px;
+}
+
+.title{
+      margin-left: auto;
+      width: 200px;
+background-color: crimson;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+
+.block{
+      background-color: aqua;
+     width: 200px;
+     height: 200px;
+     margin-left: 100px;
+      margin-left: auto;
+   margin-right: auto;
+   padding: 20px;
+   box-sizing: border-box;
+   border: 5px solid red;
+}
+
+
+
+.inline{
+      background-color: blue;
+      color:inherit;
+      margin-right:100px ;
+}
+
+.link{
+      background-color: crimson;
+      padding-bottom: 100px;
+         
+}
+
+
+.buttom{
+      background-color: deeppink;
+      padding-top: 20px;
+      padding-bottom: 20px;
+}
+
+.buttom{
+      margin-left: 300px;
+      padding: 25px 50px;
+      border: 20px solid red;
+      border-width: 20px;
+      border-style: solid;
+      border-color: red;
+      border-right-color: blue;
+
+}
+
+
+    

@@ -1,0 +1,72 @@
+/* 
+  border-radius:es la propiedad que nos permite roder vertices de forma independiente.
+  es un shorthand que engloba 4 propiedades::after:
+   border-top-left-radius: radio del borde superior izquierdo 
+   border-top- rigth-radius: radio del borde superior derecho
+   borde-bottom-rigth-radius: radio del borde inferior derecho
+   border-bottom-left-radius:radio del borde inferior izquierdo 
+
+   si solo recibe un valor dibujara un circulo en cada vertice que especifiquemos
+   
+   border-radius:50px ; circulos con 50px de  radio
+
+   si utilizamos el border-radios como shorthand hay diferencias en is uqeremos dar un valor a cada lado 
+   (circulos) o dos (elipse)
+
+   con un solo valor: 
+    
+    border-radius: 50px; circulo de 50px para cada vertice 
+    border-radius:50px 100px; circulo de 50px en el vertice superior izquierdo 
+    y en el inferior derecho 100px en el superior derecho y el inferior izquierdo
+    border-racdius:50px 100px 200px; circulo de 50px en le vertice superior izquierdo,de 100px 
+    en el superior derecho y en el inferior izquierdo y de 200px en el inferior derecho
+    border-radius:50px 100px 200px 300px; circulo de 50px en el vertice superior izquierdo
+    de 100px en el superior derecho de 200 en el inferior derecho y 300px en el inferior izquierdo.
+   */
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #333;
+}
+
+.box{
+    margin-left:auto;
+    margin-right:auto;
+    margin-top: 100px;
+    background-color: aqua;
+    width: 300px;
+    height: 300px;
+    /* border-radius: 50px; */
+    border-top-right-radius: 50px;
+    border-top-left-radius: 100px;
+    border-bottom-right-radius:150px ;
+    border-bottom-left-radius: 200px;
+
+}
+
+
+.caja{
+    margin-left:auto;
+    margin-right:auto;
+    margin-top: 100px;
+    background-color: aqua;
+    width: 300px;
+    height: 300px;
+    /* border-radius: 50px; */
+    /* border-top-right-radius: 50px;
+    border-top-left-radius: 100px;
+    border-bottom-right-radius:150px ;
+    border-bottom-left-radius: 200px; */
+border-radius: 50px / 100px;
+}
+
+.caj-2{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    background-color: darkorange;
+}

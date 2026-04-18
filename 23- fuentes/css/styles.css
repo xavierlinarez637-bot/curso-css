@@ -1,0 +1,45 @@
+/* 
+  la tipografia es la ciencia que estudi el diseño y uso de los tipos de letras 
+  
+  las fuentes son tipos especificos de letras 
+  
+  los glifos son cada uno de los dibujos que representan cada simbolo de la fuente, incluido los espacios 
+  
+  los estilos de fuentos son una modificaciones que se hacen o las fuentes, como el grosor o las inclinaciones
+  
+  familia tipografica son las diferentes fuentes que pertenecen a una misma fuente base 
+  
+  cuando usamos una propiedad text-* estamos afectando a un bloque completo
+
+  cuando utilizamos una propiedad font-* estamos afectando a la fuente de texto. 
+
+  fuente predeterminadas: son las fuentes que se concideran seguras ya que son genericas y no establecen  una familia tipografica. si no un estilo de fuente.
+  serif: fuente que tiene serifas (adornos en los caracters)
+  sans-serif: fuente sin serifas (sin adornos en los caracteres)
+  monospace: fuente que tienen el mismo espcios entre todos sus caracteres 
+  cursive: funetes que prenteden emular escritura a mano, con ligaduras y trazos fluidas
+  fantasy: fuentes que suelen ser dercorativas 
+
+
+
+  */
+
+  body{
+    background-color: #333;
+    color: white;
+    font-family: sans-serif;
+  }
+
+  .icon{
+    font-size: 3rem;
+  }
+
+  .text{
+    text-transform: uppercase;
+    text-shadow: 3px 3px 0 red;
+  }
+
+.link{
+    color: inherit;
+    text-decoration: none;
+  }

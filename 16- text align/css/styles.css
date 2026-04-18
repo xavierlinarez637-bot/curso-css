@@ -1,0 +1,56 @@
+/* 
+    text-aling es la propiedad que nos permite alinear horizontalmente el contenido de un elemento 
+    de boque que siempre el contenido NO TENGA ANCHO DECLARADO
+    
+    acepta 4 valores 
+         text-aling: left: alinea el contenido a la izquierda 
+         text-aling:rigth: alinea el contenido a la derecha 
+         texr-aling: center: alinea el contenido al centro 
+         text-aling:justify: alinea el contenido de forma justificada.
+         no es recomendable usarlo.
+ */
+
+
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+  background-color: brown;
+}
+
+.img{
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 300px;
+    height: 300px;
+    
+}
+
+.box{
+    background-color: aqua;
+    width: 100px;
+    padding: 30px o;
+    margin: 30px o;
+    border: 2px solid red;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.text{
+    text-align: center;
+}
+
+
+.link{
+    color:aqua;
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}

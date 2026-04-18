@@ -1,0 +1,58 @@
+/* 
+  es tacking context o el contexto de apilamiento es el espacio donde nustro elementos se van a ir apilandoparaque nos queden por detras y otros por delante 
+  
+  el orden stacking contex es : (delante a atras): elemento posicionado con un z-index de 1 o mas elementos posiconado sin z-index declarado (o z-index:auto;)
+  elemntos n posicionado elementos con z-index negativo*/
+
+
+*{
+    box-sizing: border-box;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    color:#333;
+}
+
+.box-1{
+    background-color: aqua;
+    position: relative;
+    z-index: 1;
+}
+
+
+.box-2{
+    background-color:purple;
+    margin-top: -50px;
+}
+
+
+
+.box-3{
+    background-color:pink;
+}
+
+.container{
+    background-color: brown;
+    margin-right:1000px;
+    margin-top: -20px;
+    position: relative;
+}
+
+.title{
+    margin: 0;
+    background-color: blue;
+    position: relative;
+    opacity: 0,75;
+    
+}
+
+.text{
+    margin: 0;
+    margin-top: -30px;
+  
+}
+
+
